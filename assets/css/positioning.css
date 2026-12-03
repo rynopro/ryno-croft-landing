@@ -16,3 +16,7 @@
 .proof-card blockquote{margin:0;font-style:italic;line-height:1.6;color:var(--muted)}
 .proof-card.polished p{margin:.5rem 0}
 .btn.ghost.light{color:#fff;border-color:rgba(255,255,255,.6)}
+
+/* keep bullet lists directly under descriptions */
+.svc .svc-desc{flex:none}
+.svc .svc-list{flex:1}
