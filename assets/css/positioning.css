@@ -20,3 +20,7 @@
 /* keep bullet lists directly under descriptions */
 .svc .svc-desc{flex:none}
 .svc .svc-list{flex:1}
+.svc .svc-list{flex:none}
+.svc .fine{order:1}
+.svc .svc-price{order:2;margin-top:auto}
+.svc .btn{order:3}
